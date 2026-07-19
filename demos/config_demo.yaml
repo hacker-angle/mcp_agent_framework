@@ -1,0 +1,34 @@
+# MCP Agent Framework 全局配置模板
+# 用户复制并重命名为 config.yaml 使用，未配置项自动使用代码内置默认值
+
+# LLM 大模型配置（OpenAI兼容接口）
+llm:
+  api_base: "https://api.deepseek.com/v1"
+  api_key: "sk-xxxxxxxxxxxxxxxxxx"
+  model_name: "deepseek-v4-flash"
+  vendor: "deepseek"
+  temperature: 0.6
+  max_tokens: 8192
+  top_p: 0.9
+
+
+# SQLite本地数据库配置（内置自动建库建表）
+sqlite:
+  db_path: "./agent_data/agent_session.db"
+
+# MCP 远程服务基础配置
+mcp_server:
+  url: "http://127.0.0.1:9000"
+
+# Agent 全局默认参数
+agent_default:
+  max_context_tokens: 8192
+  enable_deep_thought: False # 默认开启深度思考
+  deep_thought_prompt: "在回答前先进行深度思考，分步拆解问题，判断是否需要调用工具获取信息，再整合内容输出完整答案"
+
+log_enable: False
+
+
+
+
+

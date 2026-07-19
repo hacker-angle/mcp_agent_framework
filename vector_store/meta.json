@@ -1,0 +1,6 @@
+{
+  "0": "MCP Agent Framework支持Agent自主调用远程HTTP MCP工具，自动裁剪上下文节省token",
+  "1": "FAISS CPU向量数据库无需显卡，适合本地私有知识库检索，占用内存低",
+  "2": "Agent会话使用MySQL持久化存储，每个任务分配唯一随机SessionID，支持暂停与人工插入提示词",
+  "3": "框架兼容所有遵循OpenAI接口规范的大模型，支持自定义temperature、上下文长度等参数"
+}

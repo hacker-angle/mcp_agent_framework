@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-agent-framework"
+version = "0.1.0"
+authors = [{ name = "McpAgentDev" }]
+description = "MCP+OpenAI兼容模型自主决策Agent框架，自动上下文裁剪、SQLite会话持久化、任务暂停动态提词"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "tiktoken>=0.7.0",
+    "pyyaml>=6.0.1",
+    "faiss-cpu>=1.8.0",
+    "numpy>=1.26.0",
+    "sentence-transformers>=2.7.0"
+]
+
+
+[tool.setuptools.packages.find]
+where = ["src"]
